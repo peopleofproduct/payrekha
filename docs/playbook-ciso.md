@@ -157,3 +157,7 @@ thresholds tune; the intent primitive doesn't age.
 
 That last line is the real answer: the choice wasn't PayRekha vs a mature
 vendor — it was visibility vs none, during the window.
+
+For the engineering team doing the integration, hand them
+[playbook-engineer.md](playbook-engineer.md) — the API surface, data
+requirements per stage, and the technical FAQ end to end.

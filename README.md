@@ -182,7 +182,7 @@ No ML, and no hosted service — it runs on your iron. It makes no calls to gove
 
 ## Documentation
 
-- **Playbooks** — [Try it this weekend](docs/try-this-weekend.md) (hands-on runbook) · [PM playbook](docs/playbook-pm.md) · [CISO playbook](docs/playbook-ciso.md) · [CXO playbook](docs/playbook-cxo.md)
+- **Playbooks** — [Try it this weekend](docs/try-this-weekend.md) (hands-on runbook) · [Engineer playbook & FAQ](docs/playbook-engineer.md) · [PM playbook](docs/playbook-pm.md) · [CISO playbook](docs/playbook-ciso.md) · [CXO playbook](docs/playbook-cxo.md)
 - [Getting started](docs/getting-started.md): replay, then shadow via Envoy, then advise, then enforce
 - [Intents](docs/intents.md): the model, signing, key rotation, and "two keys to move money"
 - [Penny-drop](docs/penny-drop.md): why naive ₹1 rules fail at lenders

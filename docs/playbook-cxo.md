@@ -104,4 +104,5 @@ It's Diwali week. The guardian is thin. Put the line down.
 **Next step for your team:** [try-this-weekend.md](try-this-weekend.md) —
 a one-page runbook they'll actually enjoy. For the security detail:
 [playbook-ciso.md](playbook-ciso.md). For the product view:
-[playbook-pm.md](playbook-pm.md).
+[playbook-pm.md](playbook-pm.md). For the engineers who'll run it:
+[playbook-engineer.md](playbook-engineer.md).

@@ -115,3 +115,5 @@ you trust it.
 Then point at [try-this-weekend.md](try-this-weekend.md) — it's written for
 the team doing the work, not for slides. For a structured stack-by-stack
 path, [trials.md](trials.md) picks the right integration per their infra.
+For the engineers doing that work: [playbook-engineer.md](playbook-engineer.md)
+— the end-to-end technical playbook and FAQ.
